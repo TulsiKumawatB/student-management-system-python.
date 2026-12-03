@@ -218,7 +218,7 @@ class StudentManager():
 manager = StudentManager()
 manager.load_to_prg()
 while True:
-    os.system('clear')
+    os.system('cls' if os.name == 'nt' else 'clear')
     print("====MENU====")
     print("1.Add Student")
     print("2.Display Student")
@@ -229,7 +229,7 @@ while True:
     print("7.Exit\n")
     
     sch=manager.get_num_value(1,7,"Choice","Enter your choice : ")
-    os.system('clear')
+    os.system('cls' if os.name == 'nt' else 'clear')
     if sch==1:
         print("Enter some details...")
         manager.add_student()
